@@ -1,401 +1,250 @@
+<div align="center">
 
-# Dev-Showcase 🚀
+# Dev-Showcase
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Developer-Status-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Projects-12-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
-</p>
+**A curated engineering portfolio of 12 full-stack, AI, mobile, IoT, and cloud systems.**
 
-<h3 align="center">
-  A collection of advanced software engineering projects.
-</h3>
+[![Projects](https://img.shields.io/badge/Projects-12-6366F1?style=for-the-badge)](#projects)
+[![Status](https://img.shields.io/badge/Status-Active-10B981?style=for-the-badge)](#roadmap)
+[![Author](https://img.shields.io/badge/Author-@bheesham057-0F172A?style=for-the-badge&logo=github)](https://github.com/bheesham057)
 
-<p align="center">
-  Exploring modern technologies, building practical applications,
-  and developing real-world engineering solutions.
-</p>
+[Overview](#about) · [Directory](#project-directory) · [Projects](#projects) · [Standards](#development-standards) · [Structure](#repository-structure) · [Roadmap](#roadmap)
+
+</div>
 
 ---
 
-## 📌 About This Repository
+## About
 
-**Dev-Showcase** is a centralized collection of practical development projects designed to explore modern technologies and demonstrate software engineering capabilities across multiple domains.
+**Dev-Showcase** is a multi-domain engineering repository focused on building practical, production-minded software from the ground up—emphasizing clean architecture, reliability, observability, and developer experience.
 
-This repository includes projects covering:
+### Domains Covered
 
-- Frontend & Full-Stack Development
-- Backend & API Engineering
-- AI & Machine Learning
-- Database Architecture
-- Real-Time Systems
-- Mobile Application Development
-- Computer Vision
-- IoT & Embedded Systems
-- DevOps & Cloud Infrastructure
-
-Each project follows a structured development approach, focusing on functionality, scalability, maintainability, user experience and practical implementation.
+- **Frontend & Full-Stack Web:** Next.js, TypeScript, React, Tailwind CSS, shadcn/ui, multi-tenant systems
+- **Backend & API Engineering:** NestJS, FastAPI, event queues, background workers, OpenAPI, workflow orchestration
+- **AI & Computer Vision:** RAG pipelines, `pgvector`, OpenCV, YOLO, ML Kit
+- **Data & Real-Time Systems:** PostgreSQL, Prisma, Redis, WebSockets / Socket.IO, TimescaleDB
+- **Mobile, IoT & Cloud:** Kotlin + Jetpack Compose, ESP32 + MQTT, Docker, Kubernetes, Terraform, GitHub Actions, AWS, Prometheus & Grafana
 
 ---
 
-## 📂 Project Directory
+## Project Directory
 
-| # | Project | Category | Difficulty |
-|---|---|---|---|
-| 01 | [Simple Music Web App Music-Web-Application](#01-personal-developer-Music-Web-Application) | Frontend | Advanced |
-| 02 | [SaaS Analytics Platform](#02-saas-analytics-platform) | Full Stack | Advanced |
-| 03 | [E-commerce Marketplace](#03-e-commerce-marketplace) | Full Stack | Production-Level |
-| 04 | [AI-Powered SaaS Application](#04-ai-powered-saas-application) | AI Engineering | Advanced |
-| 05 | [Real-Time Project Management Platform](#05-real-time-project-management-platform) | Real-Time Systems | Advanced |
-| 06 | [Personal Finance & Investment Dashboard](#06-personal-finance--investment-dashboard) | Fintech | Advanced |
-| 07 | [TaskFlow – Enterprise Workflow Automation](#07-taskflow--enterprise-workflow-automation) | Backend Engineering | Advanced |
-| 08 | [API Explorer – Advanced API Platform](#08-api-explorer--advanced-api-platform) | API Engineering | Advanced |
-| 09 | [PocketTrack – Advanced Android Finance App](#09-pockettrack--advanced-android-finance-app) | Mobile Engineering | Advanced |
-| 10 | [SmartScan – Intelligent Recognition Platform](#10-smartscan--intelligent-recognition-platform) | Computer Vision + AI | Advanced |
-| 11 | [IoT Smart Monitoring Platform](#11-iot-smart-monitoring-platform) | IoT + Cloud | Advanced |
-| 12 | [DevOps & Cloud Infrastructure Platform](#12-devops--cloud-infrastructure-platform) | DevOps | Advanced |
-
----
-
-# 🚀 Projects
-
-## 01. Personal Developer Music-Web-Application
-
-**Category:** Advanced Frontend Development
-
-A modern, responsive developer Music-Web-Application showcasing professional identity, technical expertise, projects and development activity.
-
-**Tech Stack:**
-- Next.js & TypeScript
-- Tailwind CSS & shadcn/ui
-- Framer Motion
-- MDX
-- GitHub API
-- Vercel
-
-**Key Features:**
-- Dynamic project showcase
-- GitHub activity integration
-- Interactive animations
-- SEO optimization
-- Dark mode
-- MDX-powered blog
-- Responsive design
+| # | Project | Domain | Level | Work |
+| :-: | :--- | :--- | :--- | :--- |
+| 01 | [Music Web Application](#01-music-web-application) | Frontend+PY | Advanced | __ |
+| 02 | [SaaS Analytics Platform](#02-saas-analytics-platform) | Full Stack | Advanced | Working.. |
+| 03 | [E-Commerce Marketplace](#03-e-commerce-marketplace) | Full Stack | Production | Pending.. |
+| 04 | [AI-Powered SaaS Platform](#04-ai-powered-saas-application) | AI Engineering | Advanced |  Pending.. |
+| 05 | [Real-Time Project Management Platform](#05-real-time-project-management-platform) | Real-Time Systems | Advanced |  Pending.. |
+| 06 | [Personal Finance & Investment Dashboard](#06-personal-finance--investment-dashboard) | Fintech | Advanced |  Pending.. |
+| 07 | [TaskFlow — Enterprise Workflow Automation](#07-taskflow--enterprise-workflow-automation) | Backend Engineering | Advanced |  Pending.. |
+| 08 | [API Explorer — Developer API Platform](#08-api-explorer--advanced-api-platform) | API Engineering | Advanced |  Pending.. |
+| 09 | [PocketTrack — Android Finance App](#09-pockettrack--advanced-android-finance-app) | Mobile Engineering | Advanced |  Pending.. |
+| 10 | [SmartScan — Intelligent Recognition Platform](#10-smartscan--intelligent-recognition-platform) | Computer Vision + AI | Advanced |  Pending.. |
+| 11 | [IoT Smart Monitoring Platform](#11-iot-smart-monitoring-platform) | IoT + Cloud | Advanced | Pending.. |
+| 12 | [DevOps & Cloud Infrastructure Platform](#12-devops--cloud-infrastructure-platform) | DevOps | Advanced |  Pending.. |
 
 ---
 
-## 02. SaaS Analytics Platform
+## Projects
 
-**Category:** Advanced Full-Stack Development
+### 01. Music Web Application
+`Frontend` · `Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui` `Framer Motion`
 
-A scalable analytics platform providing interactive dashboards, business insights and multi-tenant management capabilities.
+A responsive web music player built around smooth playback controls, queue management, and a clean dark-mode interface.
 
-**Tech Stack:**
-- Next.js & TypeScript
-- TanStack Query & Zustand
-- Tailwind CSS & shadcn/ui
-- Node.js & NestJS
-- PostgreSQL & Prisma
-- Redis & BullMQ
-- Recharts
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Key Features:**
-- Multi-tenant architecture
-- Role-based access control
-- Interactive analytics
-- Subscription billing
-- Background job processing
-- Real-time dashboards
-- User and organization management
+- **Stack:** Next.js, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, Web Audio / HTML5 Audio APIs, Vercel
+- **Features:** Custom audio player bar, playlist & queue management, search & genre filtering, keyboard shortcuts, smooth micro-interactions, dark mode, responsive layout
+
+</details>
 
 ---
 
-## 03. E-commerce Marketplace
+### 02. SaaS Analytics Platform
+`Full Stack` · `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `BullMQ`
 
-**Category:** Production-Level Full-Stack Development
+A multi-tenant analytics platform with role-based access, background aggregation workers, and interactive reporting dashboards.
 
-A multi-vendor e-commerce marketplace connecting customers and sellers through a scalable shopping and order management platform.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Next.js & TypeScript
-- Tailwind CSS & shadcn/ui
-- NestJS & Node.js
-- PostgreSQL & Prisma
-- Redis
-- Stripe
-- S3-compatible storage
+- **Stack:** Next.js, TypeScript, TanStack Query, Zustand, Tailwind CSS, shadcn/ui, Node.js, NestJS, PostgreSQL, Prisma, Redis, BullMQ, Recharts
+- **Features:** Multi-tenant workspace isolation, RBAC permissions, interactive charts & funnels, subscription billing, async report jobs, live dashboard updates, org & member management
 
-**Key Features:**
-- Multi-vendor marketplace
-- Product listings and search
-- Inventory management
-- Secure payment integration
-- Order management
-- Seller dashboard
-- Product image storage
+</details>
 
 ---
 
-## 04. AI-Powered SaaS Application
+### 03. E-Commerce Marketplace
+`Full Stack` · `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `Stripe` `S3`
 
-**Category:** AI Engineering
+A multi-vendor commerce platform supporting storefront catalog browsing, seller operations, checkout, and order fulfillment.
 
-An intelligent AI-powered platform featuring conversational assistance and document-based information retrieval.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Next.js & TypeScript
-- Python & FastAPI
-- OpenAI API
-- LangChain
-- PostgreSQL & pgvector
-- Redis
-- Docker
+- **Stack:** Next.js, TypeScript, Tailwind CSS, shadcn/ui, NestJS, Node.js, PostgreSQL, Prisma, Redis, Stripe, S3-compatible object storage
+- **Features:** Multi-vendor storefronts, catalog search & filters, stock/inventory locking, Stripe checkout & webhooks, order lifecycle tracking, seller analytics dashboard, media uploads
 
-**Key Features:**
-- AI-powered assistant
-- RAG-based document search
-- Conversation history
-- Streaming responses
-- Document uploads
-- Usage limits
-- Intelligent prompt handling
+</details>
 
 ---
 
-## 05. Real-Time Project Management Platform
+### 04. AI-Powered SaaS Application
+`AI Engineering` · `Next.js` `FastAPI` `OpenAI API` `LangChain` `pgvector` `Redis` `Docker`
 
-**Category:** Real-Time Systems
+An AI workspace combining conversational chat, document ingestion, and semantic retrieval over user-uploaded files.
 
-A collaborative project management platform designed for teams to organize tasks, communicate and track project progress in real time.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Next.js & TypeScript
-- Tailwind CSS
-- NestJS
-- PostgreSQL & Prisma
-- Redis
-- Socket.IO
-- WebSockets
+- **Stack:** Next.js, TypeScript, Python, FastAPI, OpenAI API, LangChain, PostgreSQL (`pgvector`), Redis, Docker
+- **Features:** Streaming assistant responses, RAG document search with citations, multi-session chat history, file upload & chunking pipeline, token/usage quotas, structured prompt guardrails
 
-**Key Features:**
-- Team collaboration
-- Interactive Kanban boards
-- Live task updates
-- Comments and discussions
-- Real-time notifications
-- Permission management
-- Activity logs
+</details>
 
 ---
 
-## 06. Personal Finance & Investment Dashboard
+### 05. Real-Time Project Management Platform
+`Real-Time Systems` · `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `Socket.IO`
 
-**Category:** Fintech Engineering
+A collaborative workspace for teams to organize sprints, move cards on Kanban boards, and sync state live across clients.
 
-A personal financial management platform for tracking expenses, managing budgets and visualizing financial information.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Next.js & TypeScript
-- Tailwind CSS & shadcn/ui
-- NestJS
-- PostgreSQL & Prisma
-- Redis
-- Recharts
-- Financial data APIs
+- **Stack:** Next.js, TypeScript, Tailwind CSS, NestJS, PostgreSQL, Prisma, Redis, Socket.IO, WebSockets
+- **Features:** Interactive Kanban boards, instant task & status sync, threaded comments, real-time notifications, role permissions, audit/activity feed
 
-**Key Features:**
-- Expense analytics
-- Budget management
-- Music-Web-Application tracking
-- Transaction categorization
-- Financial reports
-- Interactive charts
-- Financial data visualization
+</details>
 
 ---
 
-## 07. TaskFlow – Enterprise Workflow Automation
+### 06. Personal Finance & Investment Dashboard
+`Fintech` · `Next.js` `NestJS` `PostgreSQL` `Prisma` `Redis` `Recharts`
 
-**Category:** Backend Engineering
+A personal finance hub for tracking cash flow, monthly budgets, transactions, and investment performance.
 
-An enterprise-oriented workflow automation system designed to manage tasks, dependencies, approvals and scheduled processes.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Next.js & TypeScript
-- Python & FastAPI
-- NestJS
-- PostgreSQL
-- Redis & BullMQ
-- Temporal
-- Docker
+- **Stack:** Next.js, TypeScript, Tailwind CSS, shadcn/ui, NestJS, PostgreSQL, Prisma, Redis, Recharts, Financial Data APIs
+- **Features:** Spending & savings analytics, budget targets & alerts, portfolio & watchlists, automated transaction categorization, monthly statements, interactive charts
 
-**Key Features:**
-- Workflow automation
-- Scheduled jobs
-- Task dependencies
-- Approval systems
-- Audit logs
-- API integrations
-- Background processing
+</details>
 
 ---
 
-## 08. API Explorer – Advanced API Platform
+### 07. TaskFlow — Enterprise Workflow Automation
+`Backend Engineering` · `Next.js` `FastAPI` `NestJS` `PostgreSQL` `BullMQ` `Temporal` `Docker`
 
-**Category:** API Engineering
+A durable workflow and job orchestration engine for multi-step pipelines, human approvals, retries, and scheduled tasks.
 
-A developer-focused API testing and management platform for creating requests, inspecting responses and organizing API collections.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Next.js & TypeScript
-- Monaco Editor
-- Node.js & NestJS
-- PostgreSQL
-- Redis
-- OpenAPI / Swagger
-- Docker
+- **Stack:** Next.js, TypeScript, Python, FastAPI, NestJS, PostgreSQL, Redis, BullMQ, Temporal, Docker
+- **Features:** DAG/step workflow execution, cron & delayed schedules, dependency resolution, approval gates, immutable audit trails, webhook/API connectors, fault-tolerant retries
 
-**Key Features:**
-- API request testing
-- Request collections
-- Authentication management
-- Environment variables
-- Response inspection
-- API documentation
-- Request history
+</details>
 
 ---
 
-## 09. PocketTrack – Advanced Android Finance App
+### 08. API Explorer — Developer API Platform
+`API Engineering` · `Next.js` `Monaco Editor` `NestJS` `PostgreSQL` `Redis` `OpenAPI` `Docker`
 
-**Category:** Mobile Engineering
+A browser-based API client and workspace for authoring requests, managing environments, and inspecting responses.
 
-An offline-first Android finance application designed for personal expense tracking and financial analytics.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Kotlin
-- Jetpack Compose
-- Android Architecture Components
-- Room Database
-- Hilt
-- Retrofit
-- WorkManager
+- **Stack:** Next.js, TypeScript, Monaco Editor, Node.js, NestJS, PostgreSQL, Redis, OpenAPI / Swagger, Docker
+- **Features:** HTTP request builder & runner, organized collections, auth profiles (Bearer, API key, OAuth), environment variables, formatted response/header viewer, OpenAPI import, execution history
 
-**Key Features:**
-- Offline-first architecture
-- Expense tracking
-- Data synchronization
-- Financial analytics
-- Notifications
-- Secure local storage
-- Transaction management
+</details>
 
 ---
 
-## 10. SmartScan – Intelligent Recognition Platform
+### 09. PocketTrack — Android Finance App
+`Mobile Engineering` · `Kotlin` `Jetpack Compose` `Room` `Hilt` `Retrofit` `WorkManager`
 
-**Category:** Computer Vision & AI
+An offline-first Android expense and budget tracker built with modern Jetpack architecture and background sync.
 
-An intelligent recognition platform combining computer vision and AI technologies for scanning, identifying and analyzing visual information.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Python
-- FastAPI
-- OpenCV
-- YOLO
-- Google ML Kit
-- PostgreSQL
-- Redis
-- Docker
+- **Stack:** Kotlin, Jetpack Compose, Android Architecture Components (MVVM/UDF), Room, Hilt, Retrofit, WorkManager
+- **Features:** Offline-first local persistence, quick expense logging, background sync with conflict handling, category & trend analytics, budget reminders, encrypted local storage
 
-**Key Features:**
-- QR code recognition
-- Barcode scanning
-- Image processing
-- Object detection
-- Product identification
-- Scan analytics
-- API integration
+</details>
 
 ---
 
-## 11. IoT Smart Monitoring Platform
+### 10. SmartScan — Intelligent Recognition Platform
+`Computer Vision + AI` · `Python` `FastAPI` `OpenCV` `YOLO` `ML Kit` `PostgreSQL` `Redis` `Docker`
 
-**Category:** IoT & Cloud Engineering
+A visual recognition service for detecting objects, reading codes/barcodes, and running inference pipelines via API.
 
-An IoT monitoring solution connecting ESP32-based devices with a cloud-powered dashboard for real-time sensor monitoring and data analysis.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- C++ & ESP32
-- MicroPython
-- MQTT
-- Python & FastAPI
-- TimescaleDB
-- React & TypeScript
-- Docker
+- **Stack:** Python, FastAPI, OpenCV, YOLO, Google ML Kit, PostgreSQL, Redis, Docker
+- **Features:** QR & barcode decoding, image preprocessing & detection, object & product recognition, scan event analytics, REST API endpoints for client apps
 
-**Key Features:**
-- Real-time sensor monitoring
-- MQTT communication
-- Historical data analytics
-- Device management
-- Monitoring alerts
-- Cloud dashboard
-- Live data visualization
+</details>
 
 ---
 
-## 12. DevOps & Cloud Infrastructure Platform
+### 11. IoT Smart Monitoring Platform
+`IoT + Cloud` · `C++` `ESP32` `MicroPython` `MQTT` `FastAPI` `TimescaleDB` `React` `Docker`
 
-**Category:** DevOps & Cloud Engineering
+An end-to-end telemetry system connecting ESP32 hardware nodes over MQTT to a time-series backend and live dashboard.
 
-A cloud infrastructure and deployment project exploring containerization, infrastructure automation, CI/CD and application monitoring.
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
 
-**Tech Stack:**
-- Docker & Kubernetes
-- Terraform
-- GitHub Actions
-- AWS
-- Prometheus
-- Grafana
-- Nginx
+- **Stack:** C++ (ESP32), MicroPython, MQTT, Python, FastAPI, TimescaleDB, React, TypeScript, Docker
+- **Features:** Live sensor telemetry ingestion, MQTT pub/sub broker integration, time-series historical queries, device registry & health status, threshold alerts, real-time web charts
 
-**Key Features:**
-- Containerized deployments
-- Kubernetes orchestration
-- Infrastructure as Code
-- CI/CD automation
-- Cloud infrastructure management
-- Application monitoring
-- Performance visualization
+</details>
 
 ---
 
-# 🛠️ Development Standards
+### 12. DevOps & Cloud Infrastructure Platform
+`DevOps` · `Docker` `Kubernetes` `Terraform` `GitHub Actions` `AWS` `Prometheus` `Grafana` `Nginx`
 
-Every project aims to follow professional development practices:
+Infrastructure-as-code, container orchestration, CI/CD pipelines, and observability stacks for repeatable deployments.
 
-- Clean and maintainable code
-- Modular architecture
-- Responsive user interfaces
-- Secure authentication and authorization
-- Database optimization
-- API validation and error handling
-- Environment-based configuration
-- Documentation and setup instructions
-- Testing and debugging
-- Deployment and production considerations
+<details>
+<summary><strong>Stack & Key Features</strong></summary>
+
+- **Stack:** Docker, Kubernetes, Terraform, GitHub Actions, AWS, Prometheus, Grafana, Nginx
+- **Features:** Multi-stage container builds, Kubernetes manifests/workloads, Terraform IaC modules, automated CI/CD checks & rollouts, reverse proxy & TLS routing, metrics dashboards & alerting
+
+</details>
 
 ---
 
-# 📁 Repository Structure
+## Development Standards
+
+Across every project in this repository, I aim to maintain:
+
+- **Code & Architecture:** Clean modularity, strict typing, clear boundaries, and readable documentation
+- **Security & Reliability:** Input validation, proper authn/authz, secrets via environment config, graceful error handling
+- **Performance & Ops:** Indexed queries, caching where warranted, automated tests, and reproducible local/cloud setups
+
+---
+
+## Repository Structure
 
 ```text
 Dev-Showcase/
-│
 ├── README.md
-│
-├── 01-personal-Music-Web-Application/
+├── 01-music-web-app/
 ├── 02-saas-analytics/
 ├── 03-ecommerce-marketplace/
 ├── 04-ai-saas/
@@ -406,42 +255,4 @@ Dev-Showcase/
 ├── 09-pockettrack-android/
 ├── 10-smartscan/
 ├── 11-iot-monitoring/
-│
 └── 12-devops-infrastructure/
-```
-
-Each project will maintain its own documentation, source code, dependencies and configuration files.
-
----
-
-# 📈 Project Roadmap
-
-| Phase | Focus |
-|---|---|
-| Phase 01 | Music-Web-Application & Frontend Engineering |
-| Phase 02 | Backend & API Engineering |
-| Phase 03 | Full-Stack Applications |
-| Phase 04 | AI & Intelligent Systems |
-| Phase 05 | Mobile Development |
-| Phase 06 | Computer Vision & IoT |
-| Phase 07 | DevOps & Cloud Infrastructure |
-
-**Development Approach:** One project at a time, with a focus on understanding, implementation, testing and documentation.
-
----
-
-# 👨‍💻 Developer
-
-**Bheesham Shastri**
-
-Developer focused on building practical software solutions and exploring modern technologies across web development, backend engineering, AI, mobile applications and embedded systems.
-
-- GitHub: [@bheesham057](https://github.com/bheesham057)
-
----
-
-<p align="center">
-  <b>Building. Learning. Improving. Engineering.</b>
-  <br />
-  <sub>Dev-Showcase — A journey through modern software development.</sub>
-</p>
