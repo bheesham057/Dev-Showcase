@@ -2,7 +2,7 @@
 # Dev-Showcase 🚀
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Developer-Portfolio-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Developer-music-web-application-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Projects-12-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
 </p>
@@ -42,7 +42,7 @@ Each project follows a structured development approach, focusing on functionalit
 
 | # | Project | Category | Difficulty |
 |---|---|---|---|
-| 01 | [Personal Developer Portfolio](#01-personal-developer-portfolio) | Frontend | Advanced |
+| 01 | [Personal Developer music-web-application](#01-personal-developer-music-web-application) | Frontend | Advanced |
 | 02 | [SaaS Analytics Platform](#02-saas-analytics-platform) | Full Stack | Advanced |
 | 03 | [E-commerce Marketplace](#03-e-commerce-marketplace) | Full Stack | Production-Level |
 | 04 | [AI-Powered SaaS Application](#04-ai-powered-saas-application) | AI Engineering | Advanced |
@@ -59,11 +59,11 @@ Each project follows a structured development approach, focusing on functionalit
 
 # 🚀 Projects
 
-## 01. Personal Developer Portfolio
+## 01. Personal Developer music-web-application
 
 **Category:** Advanced Frontend Development
 
-A modern, responsive developer portfolio showcasing professional identity, technical expertise, projects and development activity.
+A modern, responsive developer music-web-application showcasing professional identity, technical expertise, projects and development activity.
 
 **Tech Stack:**
 - Next.js & TypeScript
@@ -206,7 +206,7 @@ A personal financial management platform for tracking expenses, managing budgets
 **Key Features:**
 - Expense analytics
 - Budget management
-- Portfolio tracking
+- music-web-application tracking
 - Transaction categorization
 - Financial reports
 - Interactive charts
@@ -395,7 +395,7 @@ Dev-Showcase/
 │
 ├── README.md
 │
-├── 01-personal-portfolio/
+├── 01-personal-music-web-application/
 ├── 02-saas-analytics/
 ├── 03-ecommerce-marketplace/
 ├── 04-ai-saas/
@@ -418,7 +418,7 @@ Each project will maintain its own documentation, source code, dependencies and 
 
 | Phase | Focus |
 |---|---|
-| Phase 01 | Portfolio & Frontend Engineering |
+| Phase 01 | music-web-application & Frontend Engineering |
 | Phase 02 | Backend & API Engineering |
 | Phase 03 | Full-Stack Applications |
 | Phase 04 | AI & Intelligent Systems |
